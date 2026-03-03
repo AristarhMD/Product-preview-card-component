@@ -1,0 +1,128 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --col-black: #1c232b;
+  --col-grey: #6c7289;
+  --col-cream: #f2eae2;
+  --col-white: #fff;
+  --col-green-500: #3d8168;
+  --col-green-700: #1a4032;
+}
+
+body {
+  background: var(--col-cream);
+  font-family: "Montserrat", sans-serif;
+  display: grid;
+  place-content: center;
+  place-items: center;
+  height: 100vh;
+}
+
+main {
+  width: 21.875rem;
+  background: var(--col-white);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.product-photo {
+  display: block;
+  width: 100%;
+}
+
+.content {
+  padding: 2rem;
+}
+
+.content-title {
+  margin-bottom: 1.5rem;
+}
+
+.content-title h2 {
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 120%;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: var(--col-grey);
+  margin-bottom: 1.5rem;
+}
+
+.content-title h1 {
+  font-family: "Fraunces", sans-serif;
+  color: var(--col-black);
+  font-size: 2rem;
+  font-weight: 700;
+
+  line-height: 100%;
+  margin-bottom: 1.5rem;
+}
+
+.content-title p {
+  font-size: 0.875rem;
+  line-height: 160%;
+  color: var(--col-grey);
+}
+
+.price {
+  color: var(--col-green-500);
+  font-size: 2rem;
+  font-family: "Fraunces", sans-serif;
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.old-price {
+  margin-left: 1rem;
+  font-size: 0.8125rem;
+  font-family: "Montserrat", sans-serif;
+  color: var(--col-grey);
+  text-decoration: line-through;
+}
+
+.cta {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  background: var(--col-green-500);
+  border: none;
+  border-radius: 8px;
+  padding: 1.09rem 0;
+  color: var(--col-white);
+  font-size: 0.875rem;
+  font-weight: bold;
+  line-height: 110%;
+  transition: all 0.3s ease-in-out;
+}
+
+.cta:hover {
+  cursor: pointer;
+  background: var(--col-green-700);
+}
+
+/* Query */
+
+@media only screen and (min-width: 768px) {
+  main {
+    width: 37.5rem;
+    display: flex;
+  }
+
+  .product-photo {
+    content: url(images/image-product-desktop.jpg);
+    width: 18.75rem;
+  }
+
+  .content-title,
+  .price {
+    margin-bottom: 2rem;
+  }
+}
